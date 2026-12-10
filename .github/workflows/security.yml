@@ -84,7 +84,7 @@ jobs:
             --new=new-results.json
             --gh-annotations=true
             --fail-on-vuln=true
-      - uses: github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+      - uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         # A fork pull request cannot write security events, so the upload is
         # skipped rather than failing the job; the annotations above still show
         # the added advisories on the diff.
@@ -120,7 +120,7 @@ jobs:
       # action installs the tree first, which would run the install scripts of
       # the very dependencies being audited. `.nvmrc` keeps the version aligned
       # with the composite without repeating it here.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
       - run: npm audit --omit=dev --audit-level=high
@@ -162,7 +162,7 @@ jobs:
             --config p/github-actions \
             --metrics=off \
             --sarif --output semgrep.sarif --error
-      - uses: github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+      - uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         # See the note on osv-scanner-pr: a fork pull request cannot write
         # security events, so the upload is skipped rather than failing the job.
         if: ${{ !cancelled() && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) }}
