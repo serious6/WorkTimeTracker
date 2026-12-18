@@ -7,7 +7,7 @@ updates:
     schedule:
       interval: weekly
     cooldown:
-      default-days: 7
+      default-days: 4
     groups:
       npm:
         patterns: ["*"]
@@ -16,7 +16,7 @@ updates:
     schedule:
       interval: weekly
     cooldown:
-      default-days: 7
+      default-days: 4
     groups:
       cargo:
         patterns: ["*"]
@@ -27,7 +27,7 @@ updates:
     schedule:
       interval: weekly
     cooldown:
-      default-days: 7
+      default-days: 4
     groups:
       github-actions:
         patterns: ["*"]
@@ -36,7 +36,7 @@ updates:
     schedule:
       interval: weekly
     cooldown:
-      default-days: 7
+      default-days: 4
     groups:
       docker:
         patterns: ["*"]
@@ -45,7 +45,7 @@ updates:
     schedule:
       interval: weekly
     cooldown:
-      default-days: 7
+      default-days: 4
     groups:
       docker-compose:
         patterns: ["*"]
