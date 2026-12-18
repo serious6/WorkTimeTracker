@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:27:11.258Z",
+  "generatedAt": "2026-12-18T10:30:23.896Z",
   "appVersion": "0.2.3",
   "npm": [
     {
@@ -2590,7 +2590,7 @@
     },
     {
       "name": "rustls",
-      "version": "0.23.48",
+      "version": "0.23.49",
       "license": "Apache-2.0 OR ISC OR MIT",
       "publisher": null,
       "repository": "https://github.com/rustls/rustls",
