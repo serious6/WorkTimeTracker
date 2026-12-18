@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:20:09.550Z",
+  "generatedAt": "2026-12-18T10:27:11.258Z",
   "appVersion": "0.2.3",
   "npm": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "name": "@tanstack/query-core",
-      "version": "5.108.4",
+      "version": "5.108.7",
       "license": "MIT",
       "publisher": "tannerlinsley",
       "repository": "https://github.com/TanStack/query.git",
@@ -36,7 +36,7 @@
     },
     {
       "name": "@tanstack/react-query",
-      "version": "5.108.4",
+      "version": "5.108.7",
       "license": "MIT",
       "publisher": "tannerlinsley",
       "repository": "https://github.com/TanStack/query.git",
@@ -300,7 +300,7 @@
     },
     {
       "name": "lucide-react",
-      "version": "1.87.0",
+      "version": "1.91.0",
       "license": "ISC",
       "publisher": "Eric Fennis",
       "repository": "https://github.com/lucide-icons/lucide.git",
