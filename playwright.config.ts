@@ -34,9 +34,10 @@ export default defineConfig({
     },
     // The landing page in `docs/site` ships as plain files; serving that folder
     // statically lets the website spec load it like GitHub Pages does.
+    // Bypass Vite's project lock to run this preview alongside the app preview.
     {
       command:
-        'npx vite preview --outDir docs/site --host 127.0.0.1 --port 1421 --strictPort',
+        'npx vite preview --outDir docs/site --host 127.0.0.1 --port 1421 --strictPort --bypass-lock',
       url: 'http://127.0.0.1:1421',
       reuseExistingServer: !process.env.CI,
       timeout: 120_000,
