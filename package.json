@@ -23,7 +23,7 @@
     "architecture:check": "likec4 validate architecture"
   },
   "dependencies": {
-    "@tanstack/react-query": "^5.108.10",
+    "@tanstack/react-query": "^5.108.11",
     "@tauri-apps/api": "^2.13.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
