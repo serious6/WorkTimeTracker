@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:33:42.794Z",
+  "generatedAt": "2026-12-31T15:44:06.289Z",
   "appVersion": "0.2.3",
   "npm": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "name": "@tanstack/query-core",
-      "version": "5.108.10",
+      "version": "5.108.11",
       "license": "MIT",
       "publisher": "tannerlinsley",
       "repository": "https://github.com/TanStack/query.git",
@@ -36,7 +36,7 @@
     },
     {
       "name": "@tanstack/react-query",
-      "version": "5.108.10",
+      "version": "5.108.11",
       "license": "MIT",
       "publisher": "tannerlinsley",
       "repository": "https://github.com/TanStack/query.git",
