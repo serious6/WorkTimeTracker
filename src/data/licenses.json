@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:33:42.794Z",
+  "generatedAt": "2026-12-31T15:44:01.099Z",
   "appVersion": "0.2.3",
   "npm": [
     {
@@ -1846,7 +1846,7 @@
     },
     {
       "name": "keyring-core",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "license": "MIT OR Apache-2.0",
       "publisher": "Daniel Brotsky <dev@brotsky.com>",
       "repository": "https://github.com/open-source-cooperative/keyring-core.git",
